@@ -1,0 +1,9 @@
+{
+  "name": "k8s-cluster-sizer",
+  "version": "1.0.0",
+  "description": "How many machines a Kubernetes cluster needs, and whether it survives losing a zone",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ajay Dhage (https://ajaydhage.pages.dev)",
+  "scripts": { "test": "node --test", "build": "node build.mjs" }
+}

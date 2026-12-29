@@ -1,0 +1,10 @@
+:root{--panel:#b4d3d3;--plate:#e3f0f0;--ink:#0d2b2e;--soft:#2f5054;--line:#7ba3a5;--on:#f2f9f9}
+#says{font-size:1.1rem}
+.knobs{display:flex;flex-wrap:wrap;gap:.8rem 2rem;padding:.9rem 1.1rem;margin-top:1.6rem;align-items:end}.knobs p{margin:0;display:grid;gap:.2rem}.knobs .check{display:flex;align-items:center;gap:.6rem;min-height:2.6rem}.check input{width:1.2rem;height:1.2rem;accent-color:var(--ink)}select{background:var(--panel)}
+.racks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin-top:1.2rem}.zone h2{font-size:1.25rem;margin-bottom:.5rem;display:flex;justify-content:space-between;align-items:center}.zone h2 button{font:.88rem B612,sans-serif;-webkit-text-stroke:0;word-spacing:0;padding:.3rem .6rem}
+.machines{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.2rem,1fr));gap:.5rem}
+.machine{background:var(--plate);border:1px solid var(--ink);border-radius:3px;height:9rem;padding:4px;display:flex;flex-direction:column-reverse;gap:2px;overflow:hidden}.machine i{display:block;font:normal .72rem/1 B612,sans-serif;color:var(--on);background:var(--c);border-radius:1px;min-height:3px;overflow:hidden;white-space:nowrap;padding:0 .3rem}.machine i.tall{padding-top:.25rem}
+.dark .machine{border:2px dashed var(--bad);background:none}.machine .moved{outline:2px solid var(--warn);outline-offset:-2px}
+.two{display:grid;gap:2.5rem var(--gap);margin-top:2.8rem}.two>*{min-width:0}.two h2{margin-bottom:.8rem}.wide{overflow-x:auto}#work input{width:100%;min-width:4.5rem;background:var(--panel);border-color:var(--line)}#work td:first-child input{min-width:8rem}#work td{padding:.35rem .5rem}#work th{padding:.5rem}#work input.wrong{border:2px solid var(--bad)}#work button{padding:.35rem .6rem}#import{margin-top:1rem}#import pre{margin:.6rem 0 1rem}
+#others tr{cursor:pointer}#others tr:hover,#others .on{background:var(--panel)}#others button{background:none;border:0;padding:0;color:inherit;text-align:left;text-decoration:underline;text-underline-offset:.2em}#others td{white-space:nowrap}
+@media(min-width:72rem){.two{grid-template-columns:1fr 1fr}}
